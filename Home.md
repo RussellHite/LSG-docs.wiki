@@ -17,9 +17,9 @@ A Living Style Guide (LSG) helps ensure that your visual components are being bu
 * This app does not manage your app’s theme
 
 ## Modeler Configuration
-1.Install the module in your project
-2.Add **LivingStyleGuide.Homepage** to your navigation
-3.Set Default Home Page to **LivingStyleGuide.Homepage** 
+1. 1.Install the module in your project
+1. 2.Add **LivingStyleGuide.Homepage** to your navigation
+1. 3.Set Default Home Page to **LivingStyleGuide.Homepage** 
 
 ## How to Add an app Theme to your Living Style Guide (LSG)
 1.Use your own starter app and import this module. To learn more about the steps to creating your own starter app follow this link: [https://docs.mendix.com/howto/atlasui/share-company-atlas-ui-resources](https://docs.mendix.com/howto/atlasui/share-company-atlas-ui-resources)
