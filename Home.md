@@ -17,14 +17,14 @@ A Living Style Guide (LSG) helps ensure that your visual components are being bu
 * This app does not manage your app’s theme
 
 ## Modeler Configuration
-1. 1.Install the module in your project
-1. 2.Add **LivingStyleGuide.Homepage** to your navigation
-1. 3.Set Default Home Page to **LivingStyleGuide.Homepage** 
+1. Install the module in your project
+1. Add **LivingStyleGuide.Homepage** to your navigation
+1. Set Default Home Page to **LivingStyleGuide.Homepage** 
 
 ## How to Add an app Theme to your Living Style Guide (LSG)
-1.Use your own starter app and import this module. To learn more about the steps to creating your own starter app follow this link: [https://docs.mendix.com/howto/atlasui/share-company-atlas-ui-resources](https://docs.mendix.com/howto/atlasui/share-company-atlas-ui-resources)
-2.Download you own UI Resources module to this app. To learn more about the steps to creating your own UI Resources module follow this link: [https://docs.mendix.com/howto/atlasui/create-company-atlas-ui-resources](https://docs.mendix.com/howto/atlasui/create-company-atlas-ui-resources)
-3.Copy the styles folder from an existing application. The theme folder can be found here: YourProjectFolderName > theme > styles. Paste and overwrite the styles folder in the Living Style Guide app.
+1. Use your own starter app and import this module. To learn more about the steps to creating your own starter app follow this link: [https://docs.mendix.com/howto/atlasui/share-company-atlas-ui-resources](https://docs.mendix.com/howto/atlasui/share-company-atlas-ui-resources)
+1. Download you own UI Resources module to this app. To learn more about the steps to creating your own UI Resources module follow this link: [https://docs.mendix.com/howto/atlasui/create-company-atlas-ui-resources](https://docs.mendix.com/howto/atlasui/create-company-atlas-ui-resources)
+1. Copy the styles folder from an existing application. The theme folder can be found here: YourProjectFolderName > theme > styles. Paste and overwrite the styles folder in the Living Style Guide app.
 
 ## Creating your LSG Content
 * This guide is step-by-step instructions on how to create content for your LSG module. This will cover:
