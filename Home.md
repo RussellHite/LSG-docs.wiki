@@ -69,9 +69,9 @@ This section is where you will be spending most of your time.
 1. **New Item Wizard Step 3**: (Optional) Although optional, this step helps defines how to use this style item. If the item is a building block from your UI Resources module you can add the path here or if it is implemented with a class that can be added to the class field. If the item is made up of multiple modeler widgets or building blocks you may want to consider creating one or more sub items that detail how to recreate this item in the modeler. For each building step there is are fields for title, description, classes, and an image ( a screenshot of the modeler works great here.)
 1. **New Item Wizard Step 4**: The last page determines how this item will be displayed to your users. 
     1. Select which category and subcategory this item should fall under. IMPORTANT: you must define the category and sub category in order for your item to display in the Guide.
-    1.Define how you want your item to be displayed by clicking one of the buttons. The preview area shows how it will display in the Guide. 
-    1.For certain items that don’t require data, like buttons or headers you can select to show those items directly, by selecting HTML Render. For the HMTL render to work properly you need to use a class in step 3. 
-    1.To display what the items look like in your running app click large or small image button.  And then you can upload a screenshot or mockup of the item.
+    1. Define how you want your item to be displayed by clicking one of the buttons. The preview area shows how it will display in the Guide. 
+    1. For certain items that don’t require data, like buttons or headers you can select to show those items directly, by selecting HTML Render. For the HMTL render to work properly you need to use a class in step 3. 
+    1. To display what the items look like in your running app click large or small image button.  And then you can upload a screenshot or mockup of the item.
 
 ### Customizations:
 As this is a module it is as easy as developing in Mendix to customize it to match your needs. Below is a list of actions you may want to do:
