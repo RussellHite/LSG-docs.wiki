@@ -33,3 +33,25 @@ A Living Style Guide (LSG) helps ensure that your visual components are being bu
 * Creating and editing style items, this is the core content that makes up a LSG
 * Customizations
 
+### Create your LSG’s home/introduction page
+1. Click on the style guide editor dropdown on the top right and select “LSG Instructions”.
+1. Click the browse button for the lead image to select your app’s logo. The lead image will be used as the Living Style Guide’s app logo in the top right and on the homepage.
+1. Define up to 3 “Guide Instructions” that help explain to the end user of this LSG what the purpose of this application is and how they can get the most of it.
+1. Under each Guide Instructions there is a spot for the title, description and image.
+
+### Organizing your Guide
+Create categories and subcategories to organize the items in your guide.  The categories also serve as your primary navigation and the sub nav as your secondary navigation.
+
+> IMPORTANT: If you don’t set up Categories and Subcategories your style items will NOT display
+
+### Categories
+1. Click on the style guide editor dropdown on the top right and select “Edit Categories”.
+1. For each new Category you create the title is required, as it will serve as the primary navigation in your app. _SUGGESTION: If you are having trouble thinking of how organize your style item. Here are 4 starting categories to get you started: _
+1. 1. **Functional Patterns**:  These are UX patterns that showcase the functionality of your application. This can be as complex as a wizard or as simple as a button.
+1. 1. **Perceptual Patterns**:  These patterns are the glue that hold the functional patterns together. They include the colors, typography and spacing
+1. 1. **Page Anatomy**: These items help give your developers guidelines on how to construct different types of pages.
+1. 1. **CSS Classes**: This last category is a less visual than others but will help your developers use these classes to style your application with out the use of inline-styles
+1. Create all Categories first before creating sub categories. You may need to refresh the page to see the category display as a nav item. _NOTE: don’t worry about the order you can reorder once they are created._
+
+
+
