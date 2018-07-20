@@ -7,3 +7,18 @@ This module has built in logic for organizing and managing the visual components
 ## Typical usage scenario
 A Living Style Guide (LSG) helps ensure that your visual components are being built consistently across your application. For instance if you have two developers each working on a different wizards in an application the LSG can give details on how that wizard should be built in the modeler.
 
+## Features and Limitations
+•	Create and manage your organizational categories and subcategories. 
+•	Add details about your application’s UX audience. 
+•	Easy to search for any style items. 
+•	Use the new style items and follow the wizard instructions to create documentation for all of your apps components. 
+•	This module inherits the styles of your application to automatically start to look like your app 
+•	Anonymous and Admin user roles defined. 
+•	This app does not manage your app’s theme
+
+## Modeler Configuration
+1.	Install the module in your project
+2.	Add **LivingStyleGuide.Homepage** to your navigation
+3. 
+
+
