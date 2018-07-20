@@ -20,6 +20,10 @@ A Living Style Guide (LSG) helps ensure that your visual components are being bu
 1. Install the module in your project
 1. Add **LivingStyleGuide.Homepage** to your navigation
 1. Set Default Home Page to **LivingStyleGuide.Homepage** 
+1. Connect sample data to app:
+   1. Under Project > Settings > Select Runtime Tab
+   1. Click on the select button next to "After Runtime"
+   1. Select Microflow ASU_StubData
 
 ## How to Add an app Theme to your Living Style Guide (LSG)
 1. Use your own starter app and import this module. To learn more about the steps to creating your own starter app follow this link: [https://docs.mendix.com/howto/atlasui/share-company-atlas-ui-resources](https://docs.mendix.com/howto/atlasui/share-company-atlas-ui-resources)
@@ -68,7 +72,7 @@ This section is where you will be spending most of your time.
 1. **New Item Wizard Step 2**: Describe this item in terms that would be most beneficial for your development team. On this page you can also add quick bullet points of when it is best to use this item and tips when it’s best not to use this item.
 1. **New Item Wizard Step 3**: (Optional) Although optional, this step helps defines how to use this style item. If the item is a building block from your UI Resources module you can add the path here or if it is implemented with a class that can be added to the class field. If the item is made up of multiple modeler widgets or building blocks you may want to consider creating one or more sub items that detail how to recreate this item in the modeler. For each building step there is are fields for title, description, classes, and an image ( a screenshot of the modeler works great here.)
 1. **New Item Wizard Step 4**: The last page determines how this item will be displayed to your users. 
-    1. Select which category and subcategory this item should fall under. IMPORTANT: you must define the category and sub category in order for your item to display in the Guide.
+    1. Select which category and subcategory this item should fall under. _IMPORTANT: you must define the category and sub category in order for your item to display in the Guide._
     1. Define how you want your item to be displayed by clicking one of the buttons. The preview area shows how it will display in the Guide. 
     1. For certain items that don’t require data, like buttons or headers you can select to show those items directly, by selecting HTML Render. For the HMTL render to work properly you need to use a class in step 3. 
     1. To display what the items look like in your running app click large or small image button.  And then you can upload a screenshot or mockup of the item.
