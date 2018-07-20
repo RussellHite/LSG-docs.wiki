@@ -47,10 +47,10 @@ Create categories and subcategories to organize the items in your guide.  The ca
 ### Categories
 1. Click on the style guide editor dropdown on the top right and select “Edit Categories”.
 1. For each new Category you create the title is required, as it will serve as the primary navigation in your app. _SUGGESTION: If you are having trouble thinking of how organize your style item. Here are 4 starting categories to get you started: _
-1. 1. **Functional Patterns**:  These are UX patterns that showcase the functionality of your application. This can be as complex as a wizard or as simple as a button.
-1. 1. **Perceptual Patterns**:  These patterns are the glue that hold the functional patterns together. They include the colors, typography and spacing
-1. 1. **Page Anatomy**: These items help give your developers guidelines on how to construct different types of pages.
-1. 1. **CSS Classes**: This last category is a less visual than others but will help your developers use these classes to style your application with out the use of inline-styles
+   1. **Functional Patterns**:  These are UX patterns that showcase the functionality of your application. This can be as complex as a wizard or as simple as a button.
+   1. **Perceptual Patterns**:  These patterns are the glue that hold the functional patterns together. They include the colors, typography and spacing
+   1. **Page Anatomy**: These items help give your developers guidelines on how to construct different types of pages.
+   1. **CSS Classes**: This last category is a less visual than others but will help your developers use these classes to style your application with out the use of inline-styles
 1. Create all Categories first before creating sub categories. You may need to refresh the page to see the category display as a nav item. _NOTE: don’t worry about the order you can reorder once they are created._
 
 
