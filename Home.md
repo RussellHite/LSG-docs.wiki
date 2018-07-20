@@ -42,7 +42,7 @@ A Living Style Guide (LSG) helps ensure that your visual components are being bu
 ### Organizing your Guide
 Create categories and subcategories to organize the items in your guide.  The categories also serve as your primary navigation and the sub nav as your secondary navigation.
 
-> IMPORTANT: If you don’t set up Categories and Subcategories your style items will NOT display
+**> IMPORTANT: If you don’t set up Categories and Subcategories your style items will NOT display**
 
 ### Categories
 1. Click on the style guide editor dropdown on the top right and select “Edit Categories”.
@@ -52,6 +52,33 @@ Create categories and subcategories to organize the items in your guide.  The ca
    1. **Page Anatomy**: These items help give your developers guidelines on how to construct different types of pages.
    1. **CSS Classes**: This last category is a less visual than others but will help your developers use these classes to style your application with out the use of inline-styles
 1. Create all Categories first before creating sub categories. You may need to refresh the page to see the category display as a nav item. _NOTE: don’t worry about the order you can reorder once they are created._
+
+### Subcategories
+NOTE: Every style item has to be linked to a subcategory to display.
+1.	After you create a Category go back to the Categories page and double click the category under which you would like to create a sub category.
+2.	Click the new button under the sub categories header.
+3.	Fill in the name, optional description, and change the category it falls under if you want.
+
+### Create Style Items
+This section is where you will be spending most of your time.
+#### New Item:
+1. Click on the style guide editor dropdown on the top right and select “Add/Edit Styles”.
+1. Click New button under All Style Items header
+1. New Item Wizard Step 1: Give your new style item a name. When the Living Style Guide is in use this is the name your team can searched for.
+1. New Item Wizard Step 2: Describe this item in terms that would be most beneficial for your development team. On this page you can also add quick bullet points of when it is best to use this item and tips when it’s best not to use this item.
+1. New Item Wizard Step 3: (Optional) Although optional, this step helps defines how to use this style item. If the item is a building block from your UI Resources module you can add the path here or if it is implemented with a class that can be added to the class field. If the item is made up of multiple modeler widgets or building blocks you may want to consider creating one or more sub items that detail how to recreate this item in the modeler. For each building step there is are fields for title, description, classes, and an image ( a screenshot of the modeler works great here.)
+1. New Item Wizard Step 4: The last page determines how this item will be displayed to your users. 
+    1. Select which category and subcategory this item should fall under. IMPORTANT: you must define the category and sub category in order for your item to display in the Guide.
+    1.Define how you want your item to be displayed by clicking one of the buttons. The preview area shows how it will display in the Guide. 
+    1.For certain items that don’t require data, like buttons or headers you can select to show those items directly, by selecting HTML Render. For the HMTL render to work properly you need to use a class in step 3. 
+    1.To display what the items look like in your running app click large or small image button.  And then you can upload a screenshot or mockup of the item.
+
+### Customizations:
+As this is a module it is as easy as developing in Mendix to customize it to match your needs. Below is a list of actions you may want to do:
+* Add security roles to your app. By default the LSG module has only anonymous user role setup.
+* Customize the styling of the LSG module. All the styles are placed inline in a HTML Snippet widget called: SNP_LSGStyle. For easier editing it is recommended to integrate this as a SASS partial in your theme.
+* By default the LSG module has two generic layouts. Once you import your theme or UI Resources you may want to consider adjusting them to match your other application’s layouts.
+
 
 
 
